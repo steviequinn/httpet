@@ -581,6 +581,7 @@ Reject gags that:
 - imply emotional payoff where none should exist
 - introduce anticipation for absence-based codes (e.g. 204)
 - would confuse someone familiar with HTTP semantics
+- require reading a caption, status phrase, speech bubble, or other written language
 - fail to be caused or inspired by the provided status name or summary
 
 Respond ONLY with JSON that matches the provided schema."#
@@ -625,9 +626,9 @@ Visual language rules:
 - Use expressive faces and poses; the emotion should read instantly
 
 Text rules:
-- The HTTP code number must appear subtly and naturally in the scene (tag, label, tiny sign, badge)
-- You may include one short status phrase derived from the status name or summary (up to 6 words)
-- No other readable words allowed beyond the HTTP number and that single short phrase
+- The exact three-digit HTTP status number must appear subtly and naturally in the scene (tag, badge, or tiny sign)
+- The joke must work without reading any language; use pictograms, expressions, and physical comedy
+- No readable text other than the exact status number: no status phrases, captions, speech bubbles, or alphabetic labels
 
 Tone preservation:
 - Do not soften, justify, or add warmth to the gag
@@ -637,7 +638,7 @@ Tone preservation:
 Hard avoid:
 - watermarks, logos, brand marks
 - UI overlays
-- extra text beyond the HTTP number and the single short status phrase
+- any text beyond the exact three-digit HTTP status number
 - messy backgrounds that distract from the gag
 - weird anatomy or extra limbs
 
